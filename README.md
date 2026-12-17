@@ -29,3 +29,8 @@ Open a notebook in a Kaggle session with a GPU and run the cells in order. Each 
 ## Limits
 
 One dimension with about two neighbours per particle, a single GPU, no profiler data (Nsight Compute counters are blocked on Kaggle), and the GPU-resident cell list relies on particles never overtaking each other. See the end of each notebook for details.
+
+
+---
+
+More of my GPU and LLM systems work: [github.com/aditii010](https://github.com/aditii010)
