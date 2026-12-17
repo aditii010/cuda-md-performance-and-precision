@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-md-dark.svg">
-  <img alt="Force step from 1514 ms down to 0.18 ms at N = 65,536 on a Tesla T4, validated against OpenMM" src="assets/card-md-light.svg" width="560">
+  <img alt="Force step from 1514 ms down to 0.18 ms at N = 65,536 on a Tesla T4, validated against OpenMM" src="assets/card-md-light.svg" width="100%">
 </picture>
 
 A one-dimensional Lennard-Jones simulator written from scratch in C++ and CUDA, benchmarked on a Kaggle T4. No library does any of the computation; OpenMM is used only as an external check.
