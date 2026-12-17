@@ -1,0 +1,4 @@
+# CPU reference used by compare_to_oracle.py and oracle_openmm.py.
+# The CUDA code in the notebooks only needs nvcc (preinstalled on Kaggle).
+numpy
+openmm
