@@ -33,4 +33,4 @@ One dimension with about two neighbours per particle, a single GPU, no profiler 
 
 ---
 
-More of my GPU and LLM systems work: [github.com/aditii010](https://github.com/aditii010)
+More of my AI and GPU systems work: [github.com/aditii010](https://github.com/aditii010)
